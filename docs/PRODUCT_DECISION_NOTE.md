@@ -1,5 +1,6 @@
 # PageAudit AI: Product & Architecture Decision Note
 
+**Live URL:** https://pageaudit-ai-five.vercel.app/  
 **Owner Role:** AI Product Builder & Product Manager  
 **Scope:** Two-step SaaS landing page conversion audit workflow with SSRF-protected URL fetching and n8n JSON webhook dispatch.
 
